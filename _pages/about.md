@@ -10,7 +10,7 @@ redirect_from:
 
 
 
-Yuefei Wu is an Associate Professor and Master's Supervisor. He received his Ph.D. degree in Computer Science and Technology from Xi'an Jiaotong University, under the supervision of Prof. [Qinghua Zheng](https://baike.baidu.com/item/%E9%83%91%E5%BA%86%E5%8D%8E/83484), a Member of the Chinese Academy of Engineering. His primary research interests include **AI Security**, **Large Language Model (LLM) Security**, and **Machine Learning**.
+Yuefei Wu is an Associate Professor and Master's Supervisor. He received his Ph.D. degree in Computer Science and Technology from Xi'an Jiaotong University, a Member of the Chinese Academy of Engineering. His primary research interests include **AI Security**, **Large Language Model (LLM) Security**, and **Machine Learning**.
 
 He has published more than ten research papers in leading conferences and journals, including **AAAI, CIKM, IJCAI, Science China Information Sciences, and IEEE/ACM TASLP**, covering CCF A/B-ranked conferences and CAS Q1 journals. He holds several granted invention patents and has received a Second Prize of a Provincial Science and Technology Progress Award.
 
